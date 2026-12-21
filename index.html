@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Muxitdinova Roziya</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #131c31;
+      --border: #243252;
+      --text: #e5e7eb;
+      --muted: #9fb0d0;
+      --accent: #f5b942;
+      --pill: #1b2844;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 40px; }
+    .lang-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .lang-btn {
+      background: var(--pill); color: var(--text); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 999px; font-size: 13px; cursor: pointer;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--accent); color: #0b1220; border-color: var(--accent); font-weight: 600;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+    .header { border-bottom: 1px solid var(--border); padding-bottom: 18px; margin-bottom: 18px; }
+    .badge {
+      display: inline-block; background: rgba(245, 185, 66, 0.14); color: var(--accent);
+      border: 1px solid rgba(245, 185, 66, 0.35); padding: 4px 10px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; margin-bottom: 8px;
+    }
+    h1 { margin: 0; font-size: 26px; }
+    .subtitle { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+    h2 { margin: 20px 0 10px; font-size: 16px; color: var(--accent); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { background: var(--pill); border: 1px solid var(--border); padding: 6px 12px; border-radius: 10px; font-size: 13px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+    .btn-link {
+      display: inline-flex; align-items: center; gap: 8px; background: var(--pill); color: var(--text);
+      border: 1px solid var(--border); text-decoration: none; padding: 10px 14px; border-radius: 12px;
+      font-size: 14px; font-weight: 500; word-break: break-all;
+    }
+    .btn-link:hover { border-color: var(--accent); color: var(--accent); }
+    footer { text-align: center; margin-top: 22px; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    @media (max-width: 480px) {
+      .card { padding: 18px; }
+      h1 { font-size: 22px; }
+      .btn-link { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="top">
+    <div class="lang-bar">
+      <button class="lang-btn active" onclick="setLang('uz', this)">O'zbek</button>
+      <button class="lang-btn" onclick="setLang('ru', this)">Русский</button>
+      <button class="lang-btn" onclick="setLang('en', this)">English</button>
+      <button class="lang-btn" onclick="setLang('ar', this)">العربية</button>
+      <button class="lang-btn" onclick="setLang('ky', this)">Кыргызча</button>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <span class="badge" id="group-label">Guruh: DI-25</span>
+        <h1 id="name">Muxitdinova Roziya</h1>
+        <p class="subtitle" id="bio">
+          Assalomu alaykum! Men DI-25 guruhi talabasiman. Ushbu sahifa mening shaxsiy CV saytim bo'lib, o'zim haqimda qisqacha ma'lumot va aloqa manzillarim jamlangan.
+        </p>
+      </div>
+
+      <h2 id="skills-title">Ko'nikmalar</h2>
+      <div class="tags" id="skills-list">
+        <span class="tag">MySQL / SQL</span>
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">Hisobot va taqdimotlar</span>
+      </div>
+
+      <h2 id="langs-title">Sayt tillari</h2>
+      <div class="tags">
+        <span class="tag">O'zbek</span>
+        <span class="tag">Русский</span>
+        <span class="tag">English</span>
+        <span class="tag">العربية</span>
+        <span class="tag">Кыргызча</span>
+      </div>
+
+      <h2 id="contact-title">Aloqa</h2>
+      <div class="links">
+        <a class="btn-link" href="https://t.me/m_roziya" target="_blank" rel="noopener">Telegram: @m_roziya</a>
+        <a class="btn-link" href="mailto:muhitdinovaroziya007@gmail.com">muhitdinovaroziya007@gmail.com</a>
+      </div>
+    </div>
+
+    <footer>
+      <a href="#top" id="footer-link">Platforma muallifi: Muxitdinova Roziya</a>
+    </footer>
+  </div>
+
+  <script>
+    const content = {
+      uz: {
+        dir: "ltr",
+        group: "Guruh: DI-25",
+        name: "Muxitdinova Roziya",
+        bio: "Assalomu alaykum! Men DI-25 guruhi talabasiman. Ushbu sahifa mening shaxsiy CV saytim bo'lib, o'zim haqimda qisqacha ma'lumot va aloqa manzillarim jamlangan.",
+        skillsTitle: "Ko'nikmalar",
+        skills: ["MySQL / SQL", "HTML / CSS", "Hisobot va taqdimotlar"],
+        langsTitle: "Sayt tillari",
+        contactTitle: "Aloqa",
+        footer: "Platforma muallifi: Muxitdinova Roziya"
+      },
+      ru: {
+        dir: "ltr",
+        group: "Группа: DI-25",
+        name: "Мухитдинова Розия",
+        bio: "Здравствуйте! Я студентка группы DI-25. Это мой личный сайт-резюме с краткой информацией обо мне и контактными данными.",
+        skillsTitle: "Навыки",
+        skills: ["MySQL / SQL", "HTML / CSS", "Отчеты и презентации"],
+        langsTitle: "Языки сайта",
+        contactTitle: "Контакты",
+        footer: "Автор платформы: Мухитдинова Розия"
+      },
+      en: {
+        dir: "ltr",
+        group: "Group: DI-25",
+        name: "Muxitdinova Roziya",
+        bio: "Hello! I am a student in group DI-25. This is my personal CV website containing brief information about me and my contact details.",
+        skillsTitle: "Skills",
+        skills: ["MySQL / SQL", "HTML / CSS", "Reports & Presentations"],
+        langsTitle: "Website Languages",
+        contactTitle: "Contact",
+        footer: "Platform author: Muxitdinova Roziya"
+      },
+      ar: {
+        dir: "rtl",
+        group: "المجموعة: DI-25",
+        name: "موخيتدينوفا روزيا",
+        bio: "مرحباً! أنا طالبة في المجموعة DI-25. هذه صفحتي الشخصية للسيرة الذاتية وتحتوي على معلومات مختصرة عني ووسائل التواصل.",
+        skillsTitle: "المهارات",
+        skills: ["MySQL / SQL", "HTML / CSS", "التقارير والعروض التقديمية"],
+        langsTitle: "لغات الموقع",
+        contactTitle: "التواصل",
+        footer: "مؤلفة المنصة: موخيتدينوفا روزيا"
+      },
+      ky: {
+        dir: "ltr",
+        group: "Топ: DI-25",
+        name: "Мухитдинова Розия",
+        bio: "Саламатсызбы! Мен DI-25 тобунун студентимин. Бул менин жеке CV сайтым болуп, кыскача маалымат жана байланыш даректерим жайгаштырылган.",
+        skillsTitle: "Көндүмдөр",
+        skills: ["MySQL / SQL", "HTML / CSS", "Отчёттор жана презентациялар"],
+        langsTitle: "Сайт тилдери",
+        contactTitle: "Байланыш",
+        footer: "Платформа автору: Мухитдинова Розия"
+      }
+    };
+
+    function setLang(lang, btn) {
+      const data = content[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = data.dir;
+      document.getElementById("group-label").textContent = data.group;
+      document.getElementById("name").textContent = data.name;
+      document.getElementById("bio").textContent = data.bio;
+      document.getElementById("skills-title").textContent = data.skillsTitle;
+      document.getElementById("langs-title").textContent = data.langsTitle;
+      document.getElementById("contact-title").textContent = data.contactTitle;
+      document.getElementById("footer-link").textContent = data.footer;
+      document.getElementById("skills-list").innerHTML =
+        data.skills.map(s => `<span class="tag">${s}</span>`).join("");
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+  </script>
+</body>
+</html>
